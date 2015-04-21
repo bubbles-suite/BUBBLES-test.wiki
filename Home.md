@@ -2,7 +2,7 @@
 Documentation
 -------------
 
-1. Introduction
+1. [[Introduction|Introduction]]
 
  1.1. What is BUBBLES   
  1.2. BUBBLES Features   

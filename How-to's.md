@@ -1,0 +1,97 @@
+
+# 4. How-to's
+ 
+##  4.1 Configuring the simulation box
+
+...
+
+
+##  4.2 Setting the parameters of a simulation
+
+The basic set-up parameters needed to run a simulation are typically: 
+the number of time-steps, the time-step length, the sampling 
+period and other settings related to the hardware where the simulation is
+running such as the GPU ID or the number of available parallel threads.
+All these parameters, and others, can be set inside the configuration 
+file with the default name 'setup.dat'.
+
+
+##  4.3 Setting a protein buffer
+
+In some situations, very low concentrations of NPs might become 
+unpractical to simulate. The simulation box that contains even one single 
+protein can be so big, that the number of proteins at even moderate concentrations 
+reaches prohibitive levels. Since the most important events occur in the vicinity of 
+the NP, one possible solution is to keep the NP fixed in the center of the 
+simulation box, and to divide the space into two regions. An inner region, 
+which contains the NP, that we call the 'reaction region'; and an outer 
+region between the limits of the 'reaction region' and the walls of the 
+simulation box that we call the 'buffer region'. The simulation uses the 
+'buffer region' as a protein reservoir to control the concentration of proteins 
+in the 'reaction region'. This trick allows for the simulation of systems 
+at very low concentrations of NPs with relatively small simulation boxes 
+and number of proteins. The initial concentration of proteins is set 
+at the stage of generation of the simulation box with the script 'genConfig.py'.
+While the simulation is running, it periodically checks whether the concentration 
+of 'free' proteins (number of proteins that are not adsorbed to the NP) in 
+the inner region is lower or higher than a virtual reference system that is 
+not using a buffer. Then it adjusts the concentration by letting a certain 
+amount of proteins interchange between the inner and the outer regions of
+the simulation box. The only limitation here, is that the initial number of 
+proteins in the buffer region needs to be high enough for the system to be 
+able to supply proteins during the simulation.
+
+
+
+##  4.4 Restarting a simulation
+ 
+There is an option to restart a simulation from a previous run using 
+the keyword 'restart' in the file 'setup.dat'. This option makes the simulation 
+load the file 'config/lastconfig.dat' (which is always created at the end
+of any simulation) just after the initialization is done. 
+All the outputs of the new simulation will be appended to the 
+previously created files in the 'results' directory. 
+
+
+##  4.5 Computing the Diffusion Coefficient of proteins
+ 
+The diffusion coefficient of the proteins can be computed from the mean 
+squared displacement computed during a simulation. The relationship between 
+these quantities is:
+    D := lim(t->inf) 1/6t MSD(t) 
+with MSD(t) := <|r(0)-r(t)|^2>. It is important to note that the MSD(t) is only 
+computed in simulations ran without the 'restart' option. The use of a buffer 
+may greatly affect the results of computing the MSD(t), leading to an incorrect 
+estimate of the diffusion coefficient. The best approach to compute D is 
+running a simulation without a buffer of proteins.
+ 
+
+##  4.6 Computing the density distribution of proteins around a NP
+ 
+At the end of each simulation, the radial distribution function 'g(r)' of proteins 
+around the central NP is computed. This function is related to the density 
+or concentration of proteins around the NP, and can be useful to characterize 
+the structure of the protein corona. The number of cycles used to compute the 
+rdf and the sampling period are determined with the keywords 'rdfTime' and 
+'rdfPeriod' in the file 'setup.dat'.
+ 
+
+##  4.7 Visualizing the trajectories with VMD
+
+VMD is a great visualization tool that can be used to analyze the configurations 
+and time evolution of a simulation graphically. The simulation outputs 
+the trajectories of all the proteins and the NP in the folder 'results/movie'.
+The file format is plain text with the extension '*.xyz'. The two basic 
+output files are 'movie.xyz' and 'movieLog.xyz'. The file 'movie.xyz' 
+contains the trajectory in linear time with an offset between frames 
+defined in 'setup.dat' by the keyword 'moviePeriod'. The file 'movieLog.xyz' 
+contains the trajectory in logarythmic time. The former is more suitable 
+to visualize the dynamics at long times, and the latter is more suitable 
+to visualize the dynamics at early stages. There are two sample VMD scripts 
+inside the 'Utils' directory that load the trajectories of the XYZ movie 
+files. These files are named 'viewstate.vmd' and 'viewstateLog.vmd'. 
+The settings of these scripts can be modified from the GUI of the 
+program to the specified geometry of the NP and proteins used in the 
+simulation.
+
+

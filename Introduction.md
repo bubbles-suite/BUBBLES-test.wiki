@@ -32,4 +32,7 @@ BUBBLES is Free Software, available under the [GNU GPL3 License](dummy link).
 This project was developed inside the [NanoTransKinetics](dummy link) project, 
 funded by the European Commission under FP7 Cooperation Programme.
 
+<img src="http://ovilanova.github.io/BUBBLES/images/NTK-logo.png" alt="alt text" height="100">
+<img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="100">
+
 We thank the collaboration of Marco Bernabei, Giancarlo Franzese and Oriol Vilanova.

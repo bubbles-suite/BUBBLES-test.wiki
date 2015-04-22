@@ -8,6 +8,9 @@ Large-scale Efficient Simulations") is a set of tools designed
 to simulate the interactions and kinetics of Nanoparticles in 
 biological enviornments of aqueous solutions containing proteins.
 
++++++++++++++++++++++++++++   
+**…. FROM DELIVERABLE 5.1**   
++++++++++++++++++++++++++++
 
 ##  1.2 BUBBLES Features
 
@@ -36,3 +39,7 @@ funded by the European Commission under FP7 Cooperation Programme.
 <img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="100">
 
 We thank the collaboration of Marco Bernabei, Giancarlo Franzese and Oriol Vilanova.
+
+## 1.5 Contact
+
+bubbles@ffn.ub.edu

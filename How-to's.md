@@ -1,12 +1,12 @@
 
 # 4. How-to's
  
-##  4.1 Configuring the simulation box
+##  4.1. Configuring the simulation box
 
 ...
 
 
-##  4.2 Setting the parameters of a simulation
+##  4.2. Setting the parameters of a simulation
 
 The basic set-up parameters needed to run a simulation are typically: 
 the number of time-steps, the time-step length, the sampling 
@@ -16,7 +16,7 @@ All these parameters, and others, can be set inside the configuration
 file with the default name 'setup.dat'.
 
 
-##  4.3 Setting a protein buffer
+##  4.3. Setting a protein buffer
 
 In some situations, very low concentrations of NPs might become 
 unpractical to simulate. The simulation box that contains even one single 
@@ -43,7 +43,7 @@ able to supply proteins during the simulation.
 
 
 
-##  4.4 Restarting a simulation
+##  4.4. Restarting a simulation
  
 There is an option to restart a simulation from a previous run using 
 the keyword 'restart' in the file 'setup.dat'. This option makes the simulation 
@@ -53,7 +53,7 @@ All the outputs of the new simulation will be appended to the
 previously created files in the 'results' directory. 
 
 
-##  4.5 Computing the Diffusion Coefficient of proteins
+##  4.5. Computing the Diffusion Coefficient of proteins
  
 The diffusion coefficient of the proteins can be computed from the mean 
 squared displacement computed during a simulation. The relationship between 
@@ -66,7 +66,7 @@ estimate of the diffusion coefficient. The best approach to compute D is
 running a simulation without a buffer of proteins.
  
 
-##  4.6 Computing the density distribution of proteins around a NP
+##  4.6. Computing the density distribution of proteins around a NP
  
 At the end of each simulation, the radial distribution function 'g(r)' of proteins 
 around the central NP is computed. This function is related to the density 
@@ -76,7 +76,7 @@ rdf and the sampling period are determined with the keywords 'rdfTime' and
 'rdfPeriod' in the file 'setup.dat'.
  
 
-##  4.7 Visualizing the trajectories with VMD
+##  4.7. Visualizing the trajectories with VMD
 
 VMD is a great visualization tool that can be used to analyze the configurations 
 and time evolution of a simulation graphically. The simulation outputs 

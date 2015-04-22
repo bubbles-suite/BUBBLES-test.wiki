@@ -8,6 +8,7 @@ Documentation
   1.2. [[BUBBLES Features|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#12-bubbles-features]]  
   1.3. [[License and distribution|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#13-license-and-distribution]]    
   1.4. [[Acknowledgment|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#14-acknowledgment]]     
+  1.5. [[Contact|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#15-contact]]
 
 
 2. [[Getting Started|Getting started]]

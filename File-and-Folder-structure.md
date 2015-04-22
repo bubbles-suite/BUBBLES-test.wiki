@@ -1,12 +1,12 @@
 
 # 3. File and Folder structure
 
-##  3.1 Input scripts
+##  3.1. Input scripts
  
  genConfig.py
 
 
-##  3.2 Generating input files
+##  3.2. Generating input files
 
 Simulation box and initial protein coordinates:   
  genConfig.py -> init.dat
@@ -15,7 +15,7 @@ Simulation configuration and initialization:
  setup.dat
 
 
-##  3.3 Output files
+##  3.3. Output files
 
 Results directory:   
  results/

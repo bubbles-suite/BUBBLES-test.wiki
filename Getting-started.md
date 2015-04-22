@@ -47,7 +47,7 @@ In case that the compilation ends succesfully, a binary with the name
 
 ##  2.3 Running BUBBLES
 
-Edit the simulation box script generator **genConfig.py** and run it:   
+[Edit](https://github.com/bubbles-suite/BUBBLES-test/wiki/How-to%27s#41-configuring-the-simulation-box) the simulation box script generator **genConfig.py** and run it:   
 `  $ ./genConfig.py`   
 or alternatively:   
 `  $ python genConfig.py`

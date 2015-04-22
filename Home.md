@@ -4,10 +4,10 @@ Documentation
 
 1. [[Introduction|Introduction]]
 
- 1.1. [[What is BUBBLES|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#11-what-is-bubbles]]   
- 1.2. [[BUBBLES Features|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#12-bubbles-features]]  
- 1.3. [[License and distribution|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#13-license-and-distribution]]    
- 1.4. [[Acknowledgment|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#14-acknowledgment]]     
+  1.1. [[What is BUBBLES|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#11-what-is-bubbles]]   
+  1.2. [[BUBBLES Features|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#12-bubbles-features]]  
+  1.3. [[License and distribution|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#13-license-and-distribution]]    
+  1.4. [[Acknowledgment|https://github.com/bubbles-suite/BUBBLES-test/wiki/Introduction#14-acknowledgment]]     
 
 
 2. [[Getting Started|Getting started]]

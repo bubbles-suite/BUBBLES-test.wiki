@@ -24,7 +24,7 @@ biological enviornments of aqueous solutions containing proteins.
 
 ##  1.3 License and distribution
 
-BUBBLES is Free Software, available under the [GNU GPL3 License](dummy link).
+**BUBBLES** is [Free Software](https://www.fsf.org/about/what-is-free-software), distributed under the [GNU GPL3 License](dummy link).
 
 
 ##  1.4 Acknowledgment

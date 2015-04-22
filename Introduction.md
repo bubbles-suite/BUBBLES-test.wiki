@@ -1,7 +1,7 @@
 
 # 1. Introduction
 
-##  1.1 What is BUBBLES
+##  1.1. What is BUBBLES
 
 BUBBLES ("BUBBLES is a User-friendly Bundle for Bio-nano 
 Large-scale Efficient Simulations") is a set of tools designed 
@@ -12,7 +12,7 @@ biological enviornments of aqueous solutions containing proteins.
 **…. FROM DELIVERABLE 5.1**   
 +++++++++++++++++++++++++++
 
-##  1.2 BUBBLES Features
+##  1.2. BUBBLES Features
 
 * Supporting CUDA-capable devices (nVidia GPU's)
 * Implicit solvent Molecular Dynamics
@@ -25,12 +25,12 @@ biological enviornments of aqueous solutions containing proteins.
 * Up to 3 kinds of different proteins
 
 
-##  1.3 License and distribution
+##  1.3. License and distribution
 
 **BUBBLES** is [Free Software](https://www.fsf.org/about/what-is-free-software), distributed under the [GNU GPL3 License](dummy link).
 
 
-##  1.4 Acknowledgment
+##  1.4. Acknowledgment
 
 This project was developed inside the [NanoTransKinetics](dummy link) project, 
 funded by the European Commission under FP7 Cooperation Programme.
@@ -40,6 +40,6 @@ funded by the European Commission under FP7 Cooperation Programme.
 
 We thank the collaboration of Marco Bernabei, Giancarlo Franzese and Oriol Vilanova.
 
-## 1.5 Contact
+## 1.5. Contact
 
 bubbles@ffn.ub.edu

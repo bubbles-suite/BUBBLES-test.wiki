@@ -10,10 +10,10 @@ To run this example, first copy the setup files back to the main directory:
 `$ cp Examples/Example1/genConfig.py .`   
 `$ cp Examples/Example1/setup.dat .`
 
-After this, follow the steps to run a simulation.
+After this, [follow the steps](https://github.com/bubbles-suite/BUBBLES-test/wiki/Getting-started#25-running-bubbles) to run a simulation.
 
 In order to visualize the results, there are some gnuplot scripts inside the Example1 directory.
-Copy these scripts to the main directory and execute them to generate the figures:   
+Copy these scripts back to the main directory and execute them to generate the figures:   
 `$ cp Examples/Example1/*.plot .`   
 `$ gnuplot.plot Adsorption.plot`   
 `$ gnuplot.plot AdsorptionLog.plot`   

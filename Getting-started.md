@@ -3,8 +3,9 @@
 
 ##  2.1. BUBBLES source code contents
 
-The major part of the source code of this project is written in the [CUDA-C](http://docs.nvidia.com/cuda/cuda-c-programming-guide/) language, with some scripts written in shell and python. Some utility scripts for plotting (gnuplot) and visualization (VMD) are also provided. The whole project size is relatively small and its file-structure is represented in ++++++(fig)+++++++
+The major part of the source code of this project is written in the [CUDA-C](http://docs.nvidia.com/cuda/cuda-c-programming-guide/) language, with some scripts written in shell and python. Some utility scripts for plotting (gnuplot) and visualization (VMD) are also provided. The whole project size is relatively small and its file-structure is:
 
+![](https://github.com/bubbles-suite/BUBBLES/blob/master/Utils/FileTree.png)
 
 
 The [Information for developers](https://github.com/bubbles-suite/BUBBLES-test/wiki/Information-for-developers#8-information-for-developers) section contains a detailed description on the structure and 

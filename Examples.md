@@ -24,17 +24,17 @@ If the installation is running without trouble, these figures should be the same
 following figures:
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/Adsorption.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/Adsorption.png" alt="alt text" width="600">   
   <figcaption>Fig1. - Number of adsorbed proteins in time</figcaption>
 </figure>
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/AdsorptionLog.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/AdsorptionLog.png" alt="alt text" width="600">   
   <figcaption>Fig2. - Number of adsorbed proteins in time, in logarithmic scale</figcaption>
 </figure> 
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/MSD.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/MSD.png" alt="alt text" width="600">   
   <figcaption>Fig3. - Mean Square Displacement of the proteins in solution</figcaption>
 </figure> 
 
@@ -43,7 +43,7 @@ Finally, inside the Example1 directory there is also a VMD snapshot showing the 
 Alternatively, initialize a new VMD session and load the script from the menu `VMD>File>Load Visualization State...`
 
  <figure>
-<img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/vmdscene.png" alt="alt text" width="300">   
+<img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example1/vmdscene.png" alt="alt text" width="500">   
   <figcaption>Fig4. - VMD snapshot of the last configuration of the system</figcaption>
 </figure> 
 
@@ -57,17 +57,17 @@ configuration of this example, and run the simulation.
 There is also a set of gnuplot scripts inside the Example2 directory to generate the EPS figures to visualize the results, once the simulation ends. The generated figures should be similar to the following ones:
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/Adsorption.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/Adsorption.png" alt="alt text" width="600">   
   <figcaption>Fig1. - Number of adsorbed proteins in time</figcaption>
 </figure>
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/AdsorptionLog.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/AdsorptionLog.png" alt="alt text" width="600">   
   <figcaption>Fig2. - Number of adsorbed proteins in time, in logarithmic scale</figcaption>
 </figure> 
 
  <figure>
-  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/MSD.png" alt="alt text" width="300">   
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/MSD.png" alt="alt text" width="600">   
   <figcaption>Fig3. - Mean Square Displacement of the proteins in solution</figcaption>
 </figure> 
 
@@ -77,6 +77,6 @@ This can be done form the VMD menu `>Graphics>Representations`, and setting the 
 of each protein.
 
  <figure>
-<img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/vmdscene.png" alt="alt text" width="300">   
+<img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/vmdscene.png" alt="alt text" width="500">   
   <figcaption>Fig4. - VMD snapshot of the last configuration of the system</figcaption>
 </figure> 

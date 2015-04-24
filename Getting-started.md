@@ -149,34 +149,32 @@ the concentration of proteins in each zone is also informed.
 A sample output of this stage is:
 
 ```
-Starting main simulation
-Step 0 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.5193 P 0.0000 T 1.0129
-Adsorbed: 8
+Step 2200000 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.4831 P 0.0000 T 0.9888
+Adsorbed: 254
 Total:         252	0	1028	
-Hard Corona:   0	0	1	
-Soft Corona 1: 2	0	1	
-Soft Corona 2: 2	0	2	
-Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Hard Corona:   46	0	198	
+Soft Corona 1: 2	0	2	
+Soft Corona 2: 4	0	2	
+Conc. obj. type 0: 1.771649e-06	 Act. Conc.: 1.888889e-06
 Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
-Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
-Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
-Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
-Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
-Adsorbed: 8
+Conc. obj. type 2: 8.990502e-06	 Act. Conc.: 9.074074e-06
+Step 2300000 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.4655 P 0.0000 T 0.9770
+Adsorbed: 247
 Total:         252	0	1028	
-Hard Corona:   0	0	1	
-Soft Corona 1: 2	0	1	
-Soft Corona 2: 2	0	2	
-Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Hard Corona:   46	0	196	
+Soft Corona 1: 1	0	0	
+Soft Corona 2: 3	0	1	
+Conc. obj. type 0: 1.771650e-06	 Act. Conc.: 1.814815e-06
 Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
-Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
-Adsorbed: 8
+Conc. obj. type 2: 8.990506e-06	 Act. Conc.: 9.333333e-06
+Step 2400000 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.5007 P 0.0000 T 1.0005
+Adsorbed: 250
 Total:         252	0	1028	
-Hard Corona:   0	0	1	
-Soft Corona 1: 2	0	1	
-Soft Corona 2: 2	0	2	
-Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Hard Corona:   46	0	198	
+Soft Corona 1: 1	0	4	
+Soft Corona 2: 1	0	0	
+Conc. obj. type 0: 1.771651e-06	 Act. Conc.: 1.925926e-06
 Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
-Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
+Conc. obj. type 2: 8.990502e-06	 Act. Conc.: 9.629630e-06
 ```
 

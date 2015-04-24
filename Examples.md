@@ -49,4 +49,8 @@ Alternatively, initialize a new VMD session and load the script from the menu `V
 
 ##   5.2 Running a simulation with multiple kinds of proteins
 
+The [second example](https://github.com/bubbles-suite/BUBBLES/tree/master/Examples/Example2) is a simulation of a system containing a NP with a radius of 50 nm at low concentration, in a solution of two kinds of proteins: a low concentration high-affinity protein and a high concentration low-affinity protein. All the remaining properties of the NP and the proteins are detailed in the file [genConfig.py](https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/genConfig.py) of this example.
+
+Now, [follow the same procedure](https://github.com/bubbles-suite/BUBBLES-test/wiki/Examples#51-running-a-simulation-with-one-kind-of-proteins) as in Example1 to copy the setup scripts and generate the initial 
+configuration of this example, and run the simulation.
 ...

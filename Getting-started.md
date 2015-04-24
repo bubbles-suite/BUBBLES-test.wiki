@@ -77,10 +77,106 @@ At runtime, the simulation prints out some information at each stage
 of the execution in case that the `verbose` flag was selected in **setup.dat**. 
 
 During initialization, it prints out some information about the simulation 
-parameters and the geometry of the simulation box.
+parameters and the geometry of the simulation box. A sample output of this 
+stage is:
+
+```
+user@machine ~/BUBBLES-master $ ./mdgpu_np setup.dat 
+Configuration file is: setup.dat
+setup.dat: setup.dat
+number of equilibration timesteps set to: 100000
+number of simulation timesteps set to: 5000000
+number of rdf measure timesteps set to: 100000
+number of movie period steps set to: 100000
+number of thermo steps set to: 100000
+number of keep ratio steps set to: 100000
+number of rdf period steps set to: 10000
+Timestep set to dt=0.050000
+Starting temperature set to Tinit=1.000000
+Thermostat objective temperature set to T0=1.000000
+Langevin Heat-bath coupling Gamma=0.005000
+Using GPU number 0
+Number of GPU threads set to 256
+Verbose mode activated
+root:./
+init.dat: ./config/init.dat
+nRef 0: 2458285
+nRef 1: 0
+nRef 2: 12474882
+K_pp: 66.000000
+EpsDiag: ON
+Debye length: 0.508000
+Parameter R_NP = 50.000000
+Parameter cutoff radius rc0: 25.500, rc1: 8.500, rc2: 15.700, 
+Parameter verlet radius rc0: 38.250, rc1: 12.750, rc2: 23.550, 
+Parameter verlet skin: 15.406
+Neighbor list allocated
+Verlet list allocated
+GPU Neighbor parameters allocated
+Init config read
+Configuration read
+Number of particles: 1280
+Computing potential tables
+End of Computing potential tables
+Temperature: 1.000363
+
+Starting simulation with 1280 particles
+Stop time: 0
+Stop mol 0: False
+Stop mol 1: False
+Stop mol 2: False
+Stop time mol 0: 0
+Stop time mol 1: 0
+Stop time mol 2: 0
+Step 0 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.4987 P 0.0000 T 0.9991
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Setting concentrations
+Verlet list computed 651 times. Update period is: 101
+```
 
 Inside the main loop, it prints out periodic information about the current 
 simulation step, temperature and number of adsorbed proteins. Each time 
 the concentration of the simulation box is set up using the external buffer, 
 the concentration of proteins in each zone is also informed.
+A sample output of this stage is:
+
+```
+Starting main simulation
+Step 0 Config 	 Etot 0.0000 Epot 0.0000 Ekin 1.5193 P 0.0000 T 1.0129
+Adsorbed: 8
+Total:         252	0	1028	
+Hard Corona:   0	0	1	
+Soft Corona 1: 2	0	1	
+Soft Corona 2: 2	0	2	
+Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
+Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
+Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
+Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
+Adsorbed: 8
+Total:         252	0	1028	
+Hard Corona:   0	0	1	
+Soft Corona 1: 2	0	1	
+Soft Corona 2: 2	0	2	
+Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
+Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
+Adsorbed: 8
+Total:         252	0	1028	
+Hard Corona:   0	0	1	
+Soft Corona 1: 2	0	1	
+Soft Corona 2: 2	0	2	
+Conc. obj. type 0: 1.771683e-06	 Act. Conc.: 1.629630e-06
+Conc. obj. type 1: 0.000000e+00	 Act. Conc.: 0.000000e+00
+Conc. obj. type 2: 8.990645e-06	 Act. Conc.: 9.777778e-06
+```
 

@@ -49,8 +49,34 @@ Alternatively, initialize a new VMD session and load the script from the menu `V
 
 ##   5.2 Running a simulation with multiple kinds of proteins
 
-The [second example](https://github.com/bubbles-suite/BUBBLES/tree/master/Examples/Example2) is a simulation of a system containing a NP with a radius of 50 nm at low concentration, in a solution of two kinds of proteins: a low concentration high-affinity protein and a high concentration low-affinity protein. All the remaining properties of the NP and the proteins are detailed in the file [genConfig.py](https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/genConfig.py) of this example.
+The [second example](https://github.com/bubbles-suite/BUBBLES/tree/master/Examples/Example2) is a simulation of a system containing a NP with a radius of 50 nm at low concentration, in a solution of two kinds of proteins: a high-affinity protein and a low-affinity protein at the same concentration. All the remaining properties of the NP and the proteins are detailed in the file [genConfig.py](https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/genConfig.py) of this example.
 
 Now, [follow the same procedure](https://github.com/bubbles-suite/BUBBLES-test/wiki/Examples#51-running-a-simulation-with-one-kind-of-proteins) as in Example1 to copy the setup scripts and generate the initial 
 configuration of this example, and run the simulation.
-...
+
+There is also a set of gnuplot scripts inside the Example2 directory to generate the EPS figures to visualize the results, once the simulation ends. The generated figures should be similar to the following ones:
+
+ <figure>
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/Adsorption.png" alt="alt text" width="300">   
+  <figcaption>Fig1. - Number of adsorbed proteins in time</figcaption>
+</figure>
+
+ <figure>
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/AdsorptionLog.png" alt="alt text" width="300">   
+  <figcaption>Fig2. - Number of adsorbed proteins in time, in logarithmic scale</figcaption>
+</figure> 
+
+ <figure>
+  <img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/MSD.png" alt="alt text" width="300">   
+  <figcaption>Fig3. - Mean Square Displacement of the proteins in solution</figcaption>
+</figure> 
+
+This example also contains a VMD snapshot showing the last configuration of the system. In these case, 
+it is possible that the geometry of the proteins needs to be tuned upon loading the VMD scene file.
+This can be done form the VMD menu `>Graphics>Representations`, and setting the Sphere `scale property` 
+of each protein.
+
+ <figure>
+<img src="https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/vmdscene.png" alt="alt text" width="300">   
+  <figcaption>Fig4. - VMD snapshot of the last configuration of the system</figcaption>
+</figure> 

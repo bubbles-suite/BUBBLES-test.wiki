@@ -73,7 +73,7 @@ There is also a set of gnuplot scripts inside the Example2 directory to generate
 
 This example also contains a VMD snapshot showing the last configuration of the system. In these case, 
 it is possible that the geometry of the proteins needs to be tuned upon loading the VMD scene file.
-This can be done form the VMD menu `>Graphics>Representations`, and setting the Sphere `scale property` 
+This can be done form the VMD menu `>Graphics>Representations`, and setting the `Sphere Scale` property 
 of each protein.
 
  <figure>

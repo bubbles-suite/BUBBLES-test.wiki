@@ -70,20 +70,16 @@ The results of the radial distribution function are written to the file **result
 
 ##  4.7. Visualizing the trajectories with VMD
 
-VMD is a great visualization tool that can be used to analyze the configurations 
-and time evolution of a simulation graphically. The simulation outputs 
-the trajectories of all the proteins and the NP in the folder 'results/movie'.
-The file format is plain text with the extension '*.xyz'. The two basic 
-output files are 'movie.xyz' and 'movieLog.xyz'. The file 'movie.xyz' 
-contains the trajectory in linear time with an offset between frames 
-defined in 'setup.dat' by the keyword 'moviePeriod'. The file 'movieLog.xyz' 
-contains the trajectory in logarythmic time. The former is more suitable 
-to visualize the dynamics at long times, and the latter is more suitable 
-to visualize the dynamics at early stages. There are two sample VMD scripts 
-inside the 'Utils' directory that load the trajectories of the XYZ movie 
-files. These files are named 'viewstate.vmd' and 'viewstateLog.vmd'. 
-The settings of these scripts can be modified from the GUI of the 
-program to the specified geometry of the NP and proteins used in the 
-simulation.
+[VMD](www.ks.uiuc.edu/Research/vmd) is a great visualization tool, aimed to molecular simulation, that can be used to analyze the configurations and time evolution of a simulation graphically. 
 
+The simulation outputs the trajectories of all the proteins and the NP in the folder **results/movie**. The file format is plain text with the extension '\*.xyz'. The two basic 
+output files found in this directory are: **movie.xyz** and **movieLog.xyz**. 
 
+The file **movie.xyz** contains the trajectory in linear time with an offset between frames 
+defined in **setup.dat** by the keyword **moviePeriod**. The file **movieLog.xyz** 
+contains the same information but in logarythmic time. The former is more suitable 
+to visualize the dynamics at long times, and the latter is preferable to visualize the dynamics at early stages. 
+
+There are two sample VMD scripts inside the **Utils** directory that load the trajectories of a XYZ movie file. These files are named **viewstate.vmd** and **viewstateLog.vmd**. 
+The settings of these scripts can be modified from the GUI of the program to the specified geometry of the NP and proteins used in the simulation. Or, alternatively, they can also be 
+modfied directly with any text editor.

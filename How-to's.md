@@ -8,14 +8,14 @@ All the settings and parameters regarding the geometry and the contents of the s
 creates a simulation box containing 1000 proteins.
 All the available parameters are well documented in the source code of the script, some of the 
 most relevant are:
-* N: The total number of proteins
-* kT: The temperature of the system in KbT units
-* L: The lateral size of the box (in nanometers)
-* RNP: The radius of the NP
-* C_NP: The concentration of NP
-* C_Prot(n): The concentration of the (n)th protein type
-* R(n), Rs(s): The radii of the proteins
-* M(n): The mass of the proteins
+* **N**: The total number of proteins
+* **kT**: The temperature of the system in KbT units
+* **L**: The lateral size of the box (in nanometers)
+* **RNP**: The radius of the NP
+* **C_NP**: The concentration of NP
+* **C_Prot(n)**: The concentration of the (n)th protein type
+* **R(n), Rs(s)**: The radii of the proteins
+* **M(n)**: The mass of the proteins
 
 
 ##  4.2. Setting the parameters of a simulation

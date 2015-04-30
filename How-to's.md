@@ -50,23 +50,19 @@ All the outputs of the new simulation will be appended to the pre-existent outpu
 ##  4.5. Computing the Diffusion Coefficient of proteins
  
 
-The diffusion coefficient of the proteins can be computed from the mean 
+The diffusion coefficient (D) of the proteins can be computed from the mean 
 squared displacement (MSD) computed during a simulation. The relationship between 
 these quantities is:   
 ![equation](http://latex.codecogs.com/gif.latex?D%20%5Cequiv%20%5Clim_%7Bt%5Crightarrow%20%5Cinfty%7D%20%5Cfrac%7B1%7D%7B6t%7D%20%5Cmathrm%7BMSD%7D(t))   
 with   
  ![equation](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BMSD%7D(t)%20%5Cequiv%20%5Cleft%3C%7C%5Cvec%7Br%7D(0)-%5Cvec%7Br%7D(t)%7C%5E2%5Cright%3E).    
-It is important to note that the MSD(t) is only computed in simulations ran without the **restart** option. The use of a buffer may greatly affect the results of the computation of the MSD(t), leading to an incorrect estimate of the diffusion coefficient D. The best approach to compute D is running a simulation without a buffer of proteins.
+It is important to note that the MSD(t) is only computed in simulations ran without the **restart** option. The use of a buffer may greatly affect the results of the computation of the MSD(t), leading to an incorrect estimate of the diffusion coefficient _D_. The best approach to compute _D_ is running a simulation without a buffer of proteins.
  
 
 ##  4.6. Computing the density distribution of proteins around a NP
  
-At the end of each simulation, the radial distribution function 'g(r)' of proteins 
-around the central NP is computed. This function is related to the density 
-or concentration of proteins around the NP, and can be useful to characterize 
-the structure of the protein corona. The number of cycles used to compute the 
-rdf and the sampling period are determined with the keywords 'rdfTime' and 
-'rdfPeriod' in the file 'setup.dat'.
+At the end of each simulation, the radial distribution function _g(r)_ (or _rdf_) of proteins 
+around the central NP is computed. This function is related to the concentration of proteins in solution around the NP, and can be useful to characterize the structure of the protein corona. The number of cycles used to compute the _rdf_ and the sampling period are determined with the keywords **rdfTime** and **rdfPeriod** inside the file **setup.dat**.
  
 
 ##  4.7. Visualizing the trajectories with VMD

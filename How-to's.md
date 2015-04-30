@@ -26,18 +26,15 @@ other settings related to the hardware where the simulation is running such are:
 ##  4.3. Setting a protein buffer
 
 In some situations, very low concentrations of NPs might become 
-unpractical to simulate. The simulation box that contains even one single 
-protein can be so big, that the number of proteins at even moderate concentrations 
-reaches prohibitive levels. Since the most important events occur in the vicinity of 
-the NP, one possible solution is to keep the NP fixed in the center of the 
-simulation box, and to divide the space into two regions. An inner region, 
-which contains the NP, that we call the 'reaction region'; and an outer 
-region between the limits of the 'reaction region' and the walls of the 
-simulation box that we call the 'buffer region'. The simulation uses the 
-'buffer region' as a protein reservoir to control the concentration of proteins 
-in the 'reaction region'. This trick allows for the simulation of systems 
-at very low concentrations of NPs with relatively small simulation boxes 
-and number of proteins. The initial concentration of proteins is set 
+unpractical to simulate, for example concentrations in the range of a few microgams per milliliter. In these conditions, a simulation box containing even one single protein is so big, that the number of proteins, even at moderate concentrations, can reach prohibitive levels. 
+
+Since the most important events occur in the vicinity of the NP, one possible solution is to keep the NP fixed in the center of the simulation box, and to divide the available space into two regions. An inner region, which contains the NP, that we call the **reaction region**; and an outer region, between the limits of the reaction region and the walls of the 
+simulation box, that we call the **buffer region**. 
+
+The simulation uses the buffer region as a protein reservoir to control the concentration of proteins in the reaction region. This trick allows for the simulation of systems 
+at very low concentrations of NPs with relatively small simulation boxes and number of proteins. 
+
+The initial concentration of proteins is set 
 at the stage of generation of the simulation box with the script 'genConfig.py'.
 While the simulation is running, it periodically checks whether the concentration 
 of 'free' proteins (number of proteins that are not adsorbed to the NP) in 

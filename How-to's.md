@@ -55,7 +55,7 @@ squared displacement (MSD) computed during a simulation. The relationship betwee
 these quantities is:   
 ![equation](http://latex.codecogs.com/gif.latex?D%20%5Cequiv%20%5Clim_%7Bt%5Crightarrow%20%5Cinfty%7D%20%5Cfrac%7B1%7D%7B6t%7D%20%5Cmathrm%7BMSD%7D(t))   
 with   
- ![equation](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BMSD%7D(t)%20%5Cequiv%20%5Cleft%3C%7Cr(0)-r(t)%7C%5E2%5Cright%3E).    
+ ![equation](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BMSD%7D(t)%20%5Cequiv%20%5Cleft%3C%7C%5Cvec%7Br%7D(0)-%5Cvec%7Br%7D(t)%7C%5E2%5Cright%3E).    
 It is important to note that the MSD(t) is only computed in simulations ran without the **restart** option. The use of a buffer may greatly affect the results of the computation of the MSD(t), leading to an incorrect estimate of the diffusion coefficient D. The best approach to compute D is running a simulation without a buffer of proteins.
  
 

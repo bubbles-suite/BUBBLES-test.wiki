@@ -22,6 +22,13 @@ All the tools and codes are freely available for download and installation, and 
 * Up to 1 Nanoparticle in simulation box
 * Up to 3 kinds of different proteins
 
+The main part of source code is written under the CUDA-C language, which is intended to run over nVidia GPU's. The code implements Molecular Dynamics simulations with implicit solvent, using the Langevin equations of motion. Different types of thermostats have been implemented for different parts of the simulation such as equilibration and production runs. 
+
+The interaction between Nanoparticles and proteins are described via effective potentials in the framework of the DLVO theory, while the protein-protein interactions are accounted for via the effective potentials initially introduced for the study of protein adsorption onto planar surfaces [Vilaseca et al. 2013]. More complex potentials involving 3-body interactions have been also implemented. These interactions have proved to be a crucial ingredient to simulate cases such as soft-corona and multilayer adsorption.
+
+The code implements an in-house algorithm to control the protein and nanoparticles (NPs) concentration during the simulations. This method allows for the simulation of systems at experimental conditions, something that would have been unfeasible otherwise: e.g., very low concentrations of NPs in moderate-to-high protein concentration solutions. The NP concentration is controlled by varying the size of the simulated system containing one single NP and the protein concentration by means of a reservoir coupled to the system. 
+
+In the spirit of the open-source phylosophy, we encourage the community to contribute and modify these codes to extend its use and applications.
 
 ##  1.3. License and distribution
 

@@ -57,13 +57,16 @@ these quantities is:
 with   
  ![equation](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BMSD%7D(t)%20%5Cequiv%20%5Cleft%3C%7C%5Cvec%7Br%7D(0)-%5Cvec%7Br%7D(t)%7C%5E2%5Cright%3E).    
 It is important to note that the MSD(t) is only computed in simulations ran without the **restart** option. The use of a buffer may greatly affect the results of the computation of the MSD(t), leading to an incorrect estimate of the diffusion coefficient _D_. The best approach to compute _D_ is running a simulation without a buffer of proteins.
+
+The results of the mean square displacement are written to the file **results/msd/msd.dat**.
  
 
 ##  4.6. Computing the density distribution of proteins around a NP
  
-At the end of each simulation, the radial distribution function _g(r)_ (or _rdf_) of proteins 
-around the central NP is computed. This function is related to the concentration of proteins in solution around the NP, and can be useful to characterize the structure of the protein corona. The number of cycles used to compute the _rdf_ and the sampling period are determined with the keywords **rdfTime** and **rdfPeriod** inside the file **setup.dat**.
- 
+At the end of each simulation, the radial distribution function _rdf_ (or _g(r)_) of proteins 
+around the central NP is computed. This function is related to the concentration (or density) of proteins in solution around the NP, and can be useful to characterize the structure of the protein corona. The number of cycles used to compute the _rdf_ and the sampling period are determined with the keywords **rdfTime** and **rdfPeriod** inside the file **setup.dat**.
+
+The results of the radial distribution function are written to the file **results/rdf/rdf.dat**.
 
 ##  4.7. Visualizing the trajectories with VMD
 

@@ -47,4 +47,4 @@ We thank the collaboration of Marco Bernabei, Giancarlo Franzese and Oriol Vilan
 
 ## 1.5. Contact
 
-Plase send all your comments and questions to the following e-mail addess: [bubbles(at)ffn(dot)ub(dot)edu](bubbles@ffn.ub.edu)
+Plase send all your comments and questions to the following e-mail addess: bubbles(at)ffn(dot)ub(dot)edu

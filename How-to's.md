@@ -42,13 +42,10 @@ outer region. This parameter can also be set in **genConfig.py**.
 
 
 ##  4.4. Restarting a simulation
- 
-There is an option to restart a simulation from a previous run using 
-the keyword 'restart' in the file 'setup.dat'. This option makes the simulation 
-load the file 'config/lastconfig.dat' (which is always created at the end
-of any simulation) just after the initialization is done. 
-All the outputs of the new simulation will be appended to the 
-previously created files in the 'results' directory. 
+
+The file **setup.dat** contains an option to restart a simulation from a previous run using 
+the keyword **restart**. This option makes the simulation load the file **config/lastconfig.dat** (which is always created at the end of any simulation) during the initialization stage. 
+All the outputs of the new simulation will be appended to the pre-existent output files in the **results** directory. 
 
 
 ##  4.5. Computing the Diffusion Coefficient of proteins

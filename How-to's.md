@@ -18,8 +18,8 @@ The basic setup parameters needed to run a simulation are typically:
 * **moviePeriod, thermoSteps, keepRatioPeriod, rdfPeriod**: the various sampling periods 
 
 other settings related to the hardware where the simulation is running such are:
-* gpuId: the GPU identifier of the target device to use 
-* nThreads: the number of GPU parallel threads to be used at runtime
+* **gpuId**: the GPU identifier of the target device to use 
+* **nThreads**: the number of GPU parallel threads to be used at runtime
 
 
 

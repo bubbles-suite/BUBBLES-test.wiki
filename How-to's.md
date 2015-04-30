@@ -43,8 +43,7 @@ outer region. This parameter can also be set in **genConfig.py**.
 
 ##  4.4. Restarting a simulation
 
-The file **setup.dat** contains an option to restart a simulation from a previous run using 
-the keyword **restart**. This option makes the simulation load the file **config/lastconfig.dat** (which is always created at the end of any simulation) during the initialization stage. 
+The file **setup.dat** contains an option that permits to restart a simulation from a previous run using the keyword **restart**. This option makes the simulation load the file **config/lastconfig.dat** (which is always created at the end of any simulation) during the initialization stage. 
 All the outputs of the new simulation will be appended to the pre-existent output files in the **results** directory. 
 
 

@@ -4,7 +4,7 @@
 ##  4.1. Configuring the simulation box
 
 All the settings and parameters regarding the geometry and the contents of the simulation box can be edited in the file **genConfig.py**. All these parameters can be modified directly in the script, with any text editor, but they can also be set as command-line arguments. For example:   
-`python genConfig.py -N 1000`   
+`$ python genConfig.py -N 1000`   
 creates a simulation box containing 1000 proteins.
 All the available parameters are well documented in the source code of the script, some of the 
 most relevant are:

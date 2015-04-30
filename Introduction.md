@@ -3,10 +3,10 @@
 
 ##  1.1. What is BUBBLES
 
-The application suite BUBBLES, which stands for "BUBBLES is a User-friendly Bundle for Bio-nano 
-Large-scale Efficient Simulations", is a set of tools designed to simulate the interactions and kinetics of Nanoparticles in biological enviornments of aqueous solutions containing proteins.
+The application suite **BUBBLES**, which stands for "BUBBLES is a User-friendly Bundle for Bio-nano 
+Large-scale Efficient Simulations", is a set of tools designed to simulate the interactions and kinetics of Nanoparticles (NP) in biological enviornments of aqueous solutions containing proteins.
 
-This suite of codes is able to run on a cluster made of Graphical Processing Units (GPUs). Such GPU clusters are now considered to be the future of molecular simulation, because by using the computational power of modern GPUs, via general-purpose GPU computing languages, they can perform calculations hundreds of times faster than those traditionally handled by the Central Processing Units (CPUs). 
+This suite of codes is able to run on a cluster made of Graphical Processing Units (GPUs). Such GPU clusters are now considered to be the future of molecular simulation, because by using the computational power of modern GPUs, via general-purpose GPU (GPGPU) computing languages, they can perform calculations hundreds of times faster than those traditionally handled by the Central Processing Units (CPUs). 
 
 All the tools and codes are freely available for download and installation, and the source code is distributed under a GNU GPL3 license. Theses pages contain detailed information of the installation and use of the codes, with some examples of use and representative case studies provided.
 

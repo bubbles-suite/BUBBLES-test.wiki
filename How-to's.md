@@ -9,13 +9,13 @@ creates a simulation box containing 1000 proteins.
 All the available parameters are well documented in the source code of the script, some of the 
 most relevant are:
 * **N**: The total number of proteins
-* **kT**: The temperature of the system in KbT units
+* **kT**: The temperature of the system (in KbT units)
 * **L**: The lateral size of the box (in nanometers)
-* **RNP**: The radius of the NP
-* **C_NP**: The concentration of NP
-* **C_Prot(n)**: The concentration of the (n)th protein type
-* **R(n), Rs(s)**: The radii of the proteins
-* **M(n)**: The mass of the proteins
+* **RNP**: The radius of the NP (in nanometers)
+* **C_NP**: The concentration of NP (in mg/ml)
+* **C_Prot(n)**: The concentration of the (n)th protein type (in mg/ml)
+* **R(n), Rs(s)**: The radii of the proteins (in nanometers)
+* **M(n)**: The mass of the proteins (in kDa)
 
 
 ##  4.2. Setting the parameters of a simulation

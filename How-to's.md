@@ -8,12 +8,18 @@
 
 ##  4.2. Setting the parameters of a simulation
 
-The basic set-up parameters needed to run a simulation are typically: 
-the number of time-steps, the time-step length, the sampling 
-period and other settings related to the hardware where the simulation is
-running such as the GPU ID or the number of available parallel threads.
-All these parameters, and others, can be set inside the configuration 
-file with the default name 'setup.dat'.
+All the following parameters, among others, can be set inside the configuration 
+file with the default name **setup.dat**.
+The basic setup parameters needed to run a simulation are typically: 
+* simulTime: the number of time-steps
+* dt: the time-step length (in internal time units)
+* the sampling period 
+
+and other settings related to the hardware where the simulation is
+running such as:
+* gpuId: the GPU identifier of the target device to use 
+* nThreads: the number of GPU parallel threads to be used at runtime
+
 
 
 ##  4.3. Setting a protein buffer

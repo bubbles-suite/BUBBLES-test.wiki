@@ -8,9 +8,9 @@ Large-scale Efficient Simulations") is a set of tools designed
 to simulate the interactions and kinetics of Nanoparticles in 
 biological enviornments of aqueous solutions containing proteins.
 
-+++++++++++++++++++++++++++   
-**…. FROM DELIVERABLE 5.1**   
-+++++++++++++++++++++++++++
+This suite of codes is able to run on a cluster made of Graphical Processing Units (GPUs). Such GPU clusters are now considered to be the future of molecular simulation, because by using the computational power of modern GPUs, via general-purpose GPU computing languages, they can perform calculations hundreds of times faster than those traditionally handled by the Central Processing Units (CPUs). 
+
+All the tools and codes are freely available for download and installation, and the source code is distributed under a GNU GPL3 license. Theses pages contain detailed information of the installation and use of the codes, with some examples of use and representative case studies provided.
 
 ##  1.2. BUBBLES Features
 

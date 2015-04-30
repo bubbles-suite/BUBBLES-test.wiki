@@ -49,15 +49,14 @@ All the outputs of the new simulation will be appended to the pre-existent outpu
 
 ##  4.5. Computing the Diffusion Coefficient of proteins
  
+
 The diffusion coefficient of the proteins can be computed from the mean 
-squared displacement computed during a simulation. The relationship between 
-these quantities is:
-    D := lim(t->inf) 1/6t MSD(t) 
-with MSD(t) := <|r(0)-r(t)|^2>. It is important to note that the MSD(t) is only 
-computed in simulations ran without the 'restart' option. The use of a buffer 
-may greatly affect the results of computing the MSD(t), leading to an incorrect 
-estimate of the diffusion coefficient. The best approach to compute D is 
-running a simulation without a buffer of proteins.
+squared displacement (MSD) computed during a simulation. The relationship between 
+these quantities is:   
+![equation](http://latex.codecogs.com/gif.latex?D%20%5Cequiv%20%5Clim_%7Bt%5Crightarrow%20%5Cinfty%7D%20%5Cfrac%7B1%7D%7B6t%7D%20%5Cmathrm%7BMSD%7D(t))   
+with   
+ ![equation](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BMSD%7D(t)%20%5Cequiv%20%5Cleft%3C%7Cr(0)-r(t)%7C%5E2%5Cright%3E).    
+It is important to note that the MSD(t) is only computed in simulations ran without the **restart** option. The use of a buffer may greatly affect the results of the computation of the MSD(t), leading to an incorrect estimate of the diffusion coefficient D. The best approach to compute D is running a simulation without a buffer of proteins.
  
 
 ##  4.6. Computing the density distribution of proteins around a NP

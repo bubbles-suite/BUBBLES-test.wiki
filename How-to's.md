@@ -10,13 +10,14 @@
 
 All the following parameters, among others, can be set inside the configuration 
 file with the default name **setup.dat**.
-The basic setup parameters needed to run a simulation are typically: 
-* simulTime: the number of time-steps
-* dt: the time-step length (in internal time units)
-* the sampling period 
 
-and other settings related to the hardware where the simulation is
-running such as:
+The basic setup parameters needed to run a simulation are typically: 
+* **equilTIme**: the number of equilibration time-steps
+* **simulTime**: the number of time-steps after equilibration
+* **dt**: the time-step length (in internal time units)
+* **moviePeriod, thermoSteps, keepRatioPeriod, rdfPeriod**: the various sampling periods 
+
+other settings related to the hardware where the simulation is running such are:
 * gpuId: the GPU identifier of the target device to use 
 * nThreads: the number of GPU parallel threads to be used at runtime
 

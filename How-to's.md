@@ -34,16 +34,10 @@ simulation box, that we call the **buffer region**.
 The simulation uses the buffer region as a protein reservoir to control the concentration of proteins in the reaction region. This trick allows for the simulation of systems 
 at very low concentrations of NPs with relatively small simulation boxes and number of proteins. 
 
-The initial concentration of proteins is set 
-at the stage of generation of the simulation box with the script 'genConfig.py'.
-While the simulation is running, it periodically checks whether the concentration 
-of 'free' proteins (number of proteins that are not adsorbed to the NP) in 
-the inner region is lower or higher than a virtual reference system that is 
-not using a buffer. Then it adjusts the concentration by letting a certain 
-amount of proteins interchange between the inner and the outer regions of
-the simulation box. The only limitation here, is that the initial number of 
-proteins in the buffer region needs to be high enough for the system to be 
-able to supply proteins during the simulation.
+The initial concentration of proteins is set in the script **genConfig.py**, during the stage of generation of the simulation box. While the simulation is running, it periodically checks whether the concentration of _free_ proteins (number of proteins that are not adsorbed to the NP) in 
+the inner region is lower or higher than the concentration of a virtual reference system that is 
+not using the buffer. It then adjusts the concentration by letting a certain amount of proteins interchange between the inner and the outer regions of the simulation box. The only limitation here, is that the initial number of proteins in the buffer region needs to be high enough for the system to be able to supply proteins during the simulation without running out of proteins in the 
+outer region. This parameter can also be set in **genConfig.py**.
 
 
 

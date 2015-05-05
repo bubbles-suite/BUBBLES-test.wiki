@@ -3,9 +3,9 @@
 
 ##  1.1. What is BUBBLES
 
-<img src="http://ovilanova.github.io/BUBBLES/images/snapshot1.png" alt="alt text" height="250">
-<img src="http://ovilanova.github.io/BUBBLES/images/snapshot2.png" alt="alt text" height="250">
-<img src="http://ovilanova.github.io/BUBBLES/images/snapshot3.png" alt="alt text" height="250">
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot1.png" alt="alt text" height="200">
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot2.png" alt="alt text" height="200">
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot3.png" alt="alt text" height="200">
 
 The application suite **BUBBLES**, which stands for "BUBBLES is a User-friendly Bundle for Bio-nano 
 Large-scale Efficient Simulations", is a set of tools designed to simulate the interactions and kinetics of Nanoparticles (NP) in biological enviornments of aqueous solutions containing proteins.

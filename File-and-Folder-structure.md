@@ -21,7 +21,8 @@ For more information on how to set up this file go to [Setting the parameters of
 
 * Adsorption time series:   
  **results/ads/adsorption.dat**   
- **results/ads/adsorptionLog.dat**
+ **results/ads/adsorptionLog.dat**   
+Find some examples and instructions on how to plot these data in the [Examples](https://github.com/bubbles-suite/BUBBLES-test/wiki/Examples#5-examples) section.
 
 * Protein concentration time series:   
  **results/concentration/concentration.dat**   

@@ -32,7 +32,7 @@ The interaction between Nanoparticles and proteins are described via effective p
 
 The code implements an in-house algorithm to control the protein and nanoparticles (NPs) concentration during the simulations. This method allows for the simulation of systems at experimental conditions, something that would have been unfeasible otherwise: e.g., very low concentrations of NPs in moderate-to-high protein concentration solutions. The NP concentration is controlled by varying the size of the simulated system containing one single NP and the protein concentration by means of a reservoir coupled to the system. 
 
-In the spirit of the open-source phylosophy, we encourage the community to contribute and modify these codes to extend its use and applications.
+In the spirit of the open-source philosophy, we encourage the community to contribute and modify these codes to extend its use and applications.
 
 ##  1.3. License and distribution
 

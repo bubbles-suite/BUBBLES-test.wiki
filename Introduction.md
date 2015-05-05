@@ -3,6 +3,10 @@
 
 ##  1.1. What is BUBBLES
 
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot1.png" alt="alt text" height="250">
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot2.png" alt="alt text" height="250">
+<img src="http://ovilanova.github.io/BUBBLES/images/snapshot3.png" alt="alt text" height="250">
+
 The application suite **BUBBLES**, which stands for "BUBBLES is a User-friendly Bundle for Bio-nano 
 Large-scale Efficient Simulations", is a set of tools designed to simulate the interactions and kinetics of Nanoparticles (NP) in biological enviornments of aqueous solutions containing proteins.
 
@@ -40,11 +44,11 @@ In the spirit of the open-source phylosophy, we encourage the community to contr
 This project was developed inside the [NanoTransKinetics](dummy link) project, 
 funded by the European Commission under FP7 Cooperation Programme.
 
-<img src="http://ovilanova.github.io/BUBBLES/images/NTK-logo.png" alt="alt text" height="100">
-<img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="100">
+<img src="http://ovilanova.github.io/BUBBLES/images/NTK-logo.png" alt="alt text" height="200">
+<img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="200">
 
-We thank the collaboration of Marco Bernabei, Giancarlo Franzese and Oriol Vilanova.
+We thank the collaboration of **Marco Bernabei**, **Giancarlo Franzese** and **Oriol Vilanova**.
 
 ## 1.5. Contact
 
-Plase send all your comments and questions to the following e-mail addess: bubbles(at)ffn(dot)ub(dot)edu
+Plase send all your comments and questions to the following e-mail addess: **bubbles(at)ffn(dot)ub(dot)edu**

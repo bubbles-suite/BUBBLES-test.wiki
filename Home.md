@@ -48,5 +48,5 @@ Documentation
 
 7. [[Information for developers|https://github.com/bubbles-suite/BUBBLES-test/wiki/Information-for-developers]] 
 
-8. Ongoing developement and Future changes (TODO) xx
+8. [[Ongoing development and future changes|Ongoing development and future changes]]
 

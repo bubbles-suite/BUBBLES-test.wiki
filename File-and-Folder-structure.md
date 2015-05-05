@@ -17,40 +17,40 @@ For more information on how to set up this file go to [Setting the parameters of
 ##  3.2. Output files
 
 * Main results directory:   
- results/
+ **results/**
 
 * Adsorption time series:   
- results/ads/adsorption.dat   
- results/ads/adsorptionLog.dat
+ **results/ads/adsorption.dat**   
+ **results/ads/adsorptionLog.dat**
 
 * Protein concentration time series:   
- results/concentration/concentration.dat   
- results/concentration/concentrationLog.dat
+ **results/concentration/concentration.dat**   
+ **results/concentration/concentrationLog.dat**
 
 * Mean square displacement:   
- results/msd/msd.dat
+ **results/msd/msd.dat**
 
 * Radial distribution function:   
- results/rdf/rdf.dat
+ **results/rdf/rdf.dat**
 
 * Protein trajectories:   
- results/movie/movie.xyz
- results/movie/movieLog.xyz
+ **results/movie/movie.xyz**   
+ **results/movie/movieLog.xyz**
 
 ##  3.3. Source Code
 
 * Main source code directory:   
-src/
+**src/**
 
 * Shell compile script:   
-src/compile.sh
+**src/compile.sh**
 
 * CUDA-C main:   
-src/mdgpu_np.cu
+**src/mdgpu_np.cu**
 
 * CUDA-C main header:   
-src/mdgpu_np.cuh
+**src/mdgpu_np.cuh**
 
 * Part of the NVIDIA CUTIL library:   
-src/cutil_math.h
+**src/cutil_math.h**
 

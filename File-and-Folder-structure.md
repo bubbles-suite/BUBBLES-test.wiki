@@ -44,7 +44,7 @@ To visualize these trajectories follow the procedure described in [Visualizing t
 * Main source code directory:   
 **src/**
 
-* Shell compile script:   
+* Shell compile script that generates the executable binary file **mdgpu_np**:   
 **src/compile.sh**
 
 * CUDA-C main:   

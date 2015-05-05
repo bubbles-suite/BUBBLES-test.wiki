@@ -35,7 +35,8 @@ For more information on how to set up this file go to [Setting the parameters of
 
 * Protein trajectories:   
  **results/movie/movie.xyz**   
- **results/movie/movieLog.xyz**
+ **results/movie/movieLog.xyz**   
+To visualize these trajectories follow the procedure described in [Visualizing the trajectories with VMD](https://github.com/bubbles-suite/BUBBLES-test/wiki/How-to%27s#47-visualizing-the-trajectories-with-vmd)
 
 ##  3.3. Source Code
 

@@ -45,7 +45,8 @@ To visualize these trajectories follow the procedure described in [Visualizing t
 **src/**
 
 * Shell compile script that generates the executable binary file **mdgpu_np**:   
-**src/compile.sh**
+**src/compile.sh**   
+Guidelines on how to use this script and how to build the executable can be found at [Building BUBBLES](https://github.com/bubbles-suite/BUBBLES-test/wiki/Getting-started#23-building-bubbles)
 
 * CUDA-C main:   
 **src/mdgpu_np.cu**

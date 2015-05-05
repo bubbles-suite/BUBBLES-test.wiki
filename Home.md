@@ -44,7 +44,7 @@ Documentation
   5.2 [[Running a simulation with multiple kinds of proteins|https://github.com/bubbles-suite/BUBBLES-test/wiki/Examples#52-running-a-simulation-with-multiple-kinds-of-proteins]]   
 
 
-6. Errors
+6. [[Troubleshooting and Errors|Troubleshooting and Errors]]
 
 7. [[Information for developers|https://github.com/bubbles-suite/BUBBLES-test/wiki/Information-for-developers]] 
 
